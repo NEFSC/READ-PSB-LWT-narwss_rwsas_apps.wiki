@@ -64,4 +64,4 @@
 * If you notice errors here, you have two options. You can either change them in the table below the “Open Sesame” map, OR you can change them up in the raw table. It is a better habit to make changes in the raw table to save those edits in case you need to access them later. At this stage, you can make edits in the raw table and press “Open Sesame” again.
 * “Export CSV” will create the f file in the edit folder. Every time you click this, it will overwrite any f_YYMMDD.csv file that already exists from the survey date you are investigating.
 
-Proceed to Part 3
+Proceed to [Part 3](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Aerial-Survey-Processing-App,-Aerial-Survey-Tab:-Part-3): Exporting the final CSV and generating the report
