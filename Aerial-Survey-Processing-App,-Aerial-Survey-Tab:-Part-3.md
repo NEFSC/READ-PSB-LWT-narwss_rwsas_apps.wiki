@@ -14,3 +14,4 @@
 **DO NOT CLOSE THE WINDOW YET IF YOU HAVE WHALES AND/OR ARE ON THE NETWORK**
 
 Proceed to [SAS & DMA Evaluation](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Aerial-Survey-Processing-App,-SAS-&-DMA-Evaluation-Tab)
+> See also instructions for [finalizing the data file](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Aerial-Survey-Processing-App,-Finalizing-the-data-file) outside of the App
