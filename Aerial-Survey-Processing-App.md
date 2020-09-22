@@ -7,8 +7,7 @@
 2. The “Local” option is for use off network when VPN is not available (when surveys are done out of the country) or in a shiny EMERGENCY. If you are looking locally, the pathway you enter should be the pathway where the edit files are stored. For detailed instructions, see the “Offline Functionality” section at the end of this document.
 ## Tabs
  ### Aerial Survey
-   * Process flight data
-   * Generate a survey report
+   Process flight data and generate a survey report
+>  [Part 1](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Aerial-Survey-Tab:-Part-1---Aerial-Survey-Processing-App)
  ### SAS & DMA Evaluation
-   * Option to upload sightings directly to the Sighting Advisory System and/or option to upload DMA to Oracle Database if applicable and if on the network.
-   * Option to download KML for DMA if applicable.
+   Upload sightings directly to the Sighting Advisory System and/or upload Dynamic Management Area (DMA) database if applicable and if on the network. Option to download KML for DMA if applicable.
