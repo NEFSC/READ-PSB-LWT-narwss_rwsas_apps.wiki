@@ -5,5 +5,5 @@
 ## Here you will find instructions on how to use the following apps:
 
 ### 1. [Aerial Survey Processing App](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Aerial-Survey-Processing-App)
-### 2. Trigger Analysis
+### 2. [Trigger Analysis](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Trigger-Analysis)
 ### 3. Photo Position Finder
