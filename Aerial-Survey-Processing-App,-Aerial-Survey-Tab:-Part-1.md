@@ -7,3 +7,5 @@ ii. Multi-flight days: [YYMMDD].gps, [YYMMDD (1)].eff, [YYMMDD (2)].eff, [YYMMDD
 2. You can have as many sig and eff files as you want (in case VOR crashed)
 2. Editted eff/sig files: “Yes” means you have edits that you have done before and you would like to load in. “No” means this is the first time you are looking at this data or you want to start from scratch with the raw files – your old edits will be overwritten.
 3. Click “Edit Raw Eff & Sig”
+
+Proceed to [Part 2](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Aerial-Survey-Processing-App,-Aerial-Survey-Tab:-Part-2)
