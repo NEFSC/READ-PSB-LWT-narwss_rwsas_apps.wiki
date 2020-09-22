@@ -1,6 +1,6 @@
 # Exporting the final CSV and generating the report
 
-### 1. Clicking Export CSV (this takes about 10 sec)
+### 1. Click Export CSV (this takes about 10 sec)
 * This will write your f_YYMMDD.csv files as mentioned above. To proceed with data editing, proceed to Part 5
 * Report tables and a figure will be generated
   * A map of the survey is generated which excludes all psi sightings and includes DMA and SMA areas
