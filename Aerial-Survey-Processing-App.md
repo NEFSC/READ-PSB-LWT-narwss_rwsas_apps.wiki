@@ -8,6 +8,7 @@
 ## Tabs
  ### Aerial Survey
    Process flight data and generate a survey report
->  [Part 1](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Aerial-Survey-Tab:-Part-1---Aerial-Survey-Processing-App)
+>  [Part 1](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Aerial-Survey-Processing-App,-Aerial-Survey-Tab:-Part-1)
+>  [Part 2](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Aerial-Survey-Processing-App,-Aerial-Survey-Tab:-Part-2)
  ### SAS & DMA Evaluation
    Upload sightings directly to the Sighting Advisory System and/or upload Dynamic Management Area (DMA) database if applicable and if on the network. Option to download KML for DMA if applicable.
