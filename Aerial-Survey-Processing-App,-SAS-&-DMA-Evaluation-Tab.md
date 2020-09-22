@@ -4,7 +4,7 @@
 ### 1. Right whale sightings for SAS:
 * A table of right whale sightings will be displayed which is compiled from the ap sightings. This table is bound for SAS, so make sure it make sense.
 * If everything looks good, click “Upload to SAS”. This button will only be available if you actually have right whale sightings. Wait for this button to be fully disabled (greys out and your cursor turns into a red circle with a line through it) before continuing.
-* If a DMA is triggered or extended the following will display:
+### 2. If a DMA is triggered or extended the following will display:
   * The proposed new DMA will plot on the map in blue, a DMA set to expire in less than a week will display in orange, whale sightings triggering the DMA are the grey dots with their core area radii encircling them. Whale sightings that do not meet DMA triggering criteria will not have the core area radius surrounding them.
   * DMA name and bounds tables are displayed.
   * If you like the DMA, click “Upload DMA to database”. This button will only be available if you actually have a DMA to consider and you are on the network R Studio. Wait for this button to be fully disabled (greys out and your cursor turns into a red circle with a line through it) before continuing.
