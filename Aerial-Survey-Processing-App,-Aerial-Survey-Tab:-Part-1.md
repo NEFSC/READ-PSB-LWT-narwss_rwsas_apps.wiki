@@ -1,12 +1,16 @@
-# Organizing survey flight files
+# Organizing flight files
 
-### 1. Put all raw files in edit_data file for the survey day.
-* Select all files (ctrl-a) and right click to rename all files YYMMDD. This will automatically put all files in the following format:
+All raw files need to be in the edit_data file for the survey day labeled as follows:
    * One-flight days: [YYMMDD].gps, [YYMMDD].eff, [YYMMDD].sig
-   * Multi-flight days: [YYMMDD].gps, [YYMMDD (1)].eff, [YYMMDD (2)].eff, [YYMMDD (1)].sig, [YYMMDD (2).sig, etc.
-* You may need to double check that the GPS file doesn’t get named with a “(1)”, otherwise this will throw an error
-* You can have as many sig and eff files as you want (in case VOR crashed)
-### 2. Edited eff/sig files: “Yes” means you have edits that you have done before and you would like to load in. “No” means this is the first time you are looking at this data or you want to start from scratch with the raw files – your old edits will be overwritten.
-### 3. Click “Edit Raw Eff & Sig”
+   * Multi-flight days: [YYMMDD].gps, [YYMMDD (1)].eff, [YYMMDD (2)].eff, [YYMMDD (1)].sig, [YYMMDD (2).sig, etc. Double check that the GPS file doesn’t get named with a “(1)”, otherwise this will throw an error. You can have as many sig and eff files as you want (in case VOR crashed)
+
+> Select all files (ctrl-a) and right click to rename all files YYMMDD. This will automatically put all files in the needed format (remember to double check the GPS file on multi-flight days).
+
+# Loading flight files into the App
+
+### 1. Enter the survey date as YYMMDD. 
+### 2. Enter the tail number for the plane that was used on this survey.
+### 3. Edited eff/sig files: “Yes” means you have edits that you have done before and you would like to load in. “No” means this is the first time you are looking at this data or you want to start from scratch with the raw files – your old edits will be overwritten.
+### 4. Click “Edit Raw Eff & Sig”
 
 Proceed to [Part 2](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Aerial-Survey-Processing-App,-Aerial-Survey-Tab:-Part-2): Editing flight data
