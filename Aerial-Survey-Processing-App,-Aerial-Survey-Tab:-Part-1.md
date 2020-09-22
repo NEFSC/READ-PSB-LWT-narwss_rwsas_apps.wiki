@@ -1,4 +1,4 @@
-# Grab your survey files
+# Organizing survey flight files
 
 1. Put all raw files in edit_data file for the survey day.
 a. Select all files (ctrl-a) and right click to rename all files YYMMDD. This will automatically put all files in the following format:
