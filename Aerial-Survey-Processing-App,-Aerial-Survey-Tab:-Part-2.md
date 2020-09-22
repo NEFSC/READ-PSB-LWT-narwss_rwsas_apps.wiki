@@ -1,4 +1,4 @@
-# Editting flight data
+# Editing flight data
 
 ### 1. Edit Raw Data: edit according to your comment fields. If you need to add or delete a row, right click. To filter by a column, click its field header.
    * DateTime: in GMT at this stage. Altering the time here will allow for the position to update in Part 3.
@@ -38,7 +38,7 @@
 
 ### 2. Click “Open Sesame” to run the following processes behind the scenes:
    * Re-queries position for any time changes.
-   * Creates an “effsig_YYMMDD.csv” file which is a file of the edits you made in the above table. This file is written over every time “Open Sesame” is pressed. It’s also the file that is loaded when “Yes” is selected for the “Editted eff/sig files?” option.
+   * Creates an “effsig_YYMMDD.csv” file which is a file of the edits you made in the above table. This file is written over every time “Open Sesame” is pressed. It’s also the file that is loaded when “Yes” is selected for the “Edited eff/sig files?” option.
    * GPS filter for positions every 8 seconds outside of effort and sighting data.
 * ALTITUDE = Default to 1000 ft Altitude if not specified and filled down.
 * ID_RELIABILITY = 2 or 3 based on ‘psi’ or not.
