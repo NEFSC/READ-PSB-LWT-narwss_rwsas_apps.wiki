@@ -1,4 +1,4 @@
-# Editting data
+# Editting flight data
 
 ### 1. Edit Raw Data: edit according to your comment fields. If you need to add or delete a row, right click. To filter by a column, click its field header.
    * DateTime: in GMT at this stage. Altering the time here will allow for the position to update in Part 3.
