@@ -9,6 +9,8 @@
   * You need to fill out the “Report Notes” with info on conditions and beaufort, and anything else noteworthy
 ### 2. If the above items look good, click “Generate Report”. 
 
+
+
 **DO NOT CLOSE THE WINDOW YET IF YOU HAVE WHALES AND/OR ARE ON THE NETWORK**
 
 Proceed to [SAS & DMA Evaluation](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Aerial-Survey-Processing-App,-SAS-&-DMA-Evaluation-Tab)
