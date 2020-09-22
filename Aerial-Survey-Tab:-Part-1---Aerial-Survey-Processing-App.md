@@ -1,0 +1,9 @@
+Grab your survey files
+1. Put all raw files in edit_data file for the survey day.
+a. Select all files (ctrl-a) and right click to rename all files YYMMDD. This will automatically put all files in the following format:
+i. One-flight days: [YYMMDD].gps, [YYMMDD].eff, [YYMMDD].sig
+ii. Multi-flight days: [YYMMDD].gps, [YYMMDD (1)].eff, [YYMMDD (2)].eff, [YYMMDD (1)].sig, [YYMMDD (2).sig, etc.
+1. You may need to double check that the GPS file doesn’t get names with a “(1)”, otherwise this will throw an error
+2. You can have as many sig and eff files as you want (or don’t want since this could mean that VOR crashed…)
+2. Editted eff/sig files: “Yes” means you have edits that you have done before and you would like to load those. “No” means this is the first time you are looking at this data or you want to start from scratch with the raw files – your old edits will be written over.
+3. Click “Edit Raw Eff & Sig”
