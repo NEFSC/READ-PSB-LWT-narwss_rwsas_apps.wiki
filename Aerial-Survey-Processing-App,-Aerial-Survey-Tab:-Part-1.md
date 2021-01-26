@@ -2,7 +2,7 @@
 
 All raw files need to be in the edit_data file for the survey day labeled as follows:
    * One-flight days: [YYMMDD].gps, [YYMMDD].eff, [YYMMDD].sig
-   * Multi-flight days: [YYMMDD].gps, [YYMMDD (1)].eff, [YYMMDD (2)].eff, [YYMMDD (1)].sig, [YYMMDD (2).sig, etc. Double check that the GPS file doesn’t get named with a “(1)”, otherwise this will throw an error. You can have as many sig and eff files as you want (in case VOR crashed)
+   * Multi-flight days: [YYMMDD].gps, [YYMMDD (1)].eff, [YYMMDD (2)].eff, [YYMMDD (1)].sig, [YYMMDD (2)].sig, [YYMMDD (1)].gps, [YYMMDD (2)].gps, etc. You can have as many sig, eff, and gps files as you want (in case VOR crashed)
 
 > Select all files (ctrl-a) and right click to rename all files YYMMDD. This will automatically put all files in the needed format (remember to double check the GPS file on multi-flight days).
 
