@@ -5,9 +5,9 @@ Before you get started, save the submission spreadsheet as a CSV. If working fro
 In the app, you will have to specify the following fields:
 
 ### 1. FILE PATHWAY: Currently, this app is only working via the "Network" pathway. 
-### 2. CAMERA TIME ZONE: select the time zone of the times entered on the spreadsheet. If you have a submission of multiple time zones, break up data into separate CSVs per time zone.
-### 3. YEAR: enter the four digit year for the **folder** where you have stored the CSV. This should also be the same as the year entered in the spreadsheet for the data. If you have a submission that spans multiple years, break up the data in separate CSVs per year. 
-### 4. FILENAME: enter the filename without extension of the CSV spreadsheet. 
+### 2. CAMERA TIME ZONE: Select the time zone of the times entered on the spreadsheet. If you have a submission of multiple time zones, break up data into separate CSVs per time zone.
+### 3. YEAR: Enter the four digit year for the _folder_ where you have stored the CSV. This should also be the same as the year entered in the spreadsheet for the data. If you have a submission that spans multiple years, break up the data in separate CSVs per year. 
+### 4. FILENAME: Enter the filename without extension of the CSV spreadsheet. 
 ### 5. PERMIT NUMBER: Enter the permit number(s) (i.e. MMPA 12345). This will be added to the “Notes” column preceded by “Permit Number: ”. You can also leave this blank if you do not want to append this information (i.e. it's already indicated in the "Notes" field).
 
 Press "Get positions" and a time counter will pop up to show how the process is going. Once it's finished, a map will display of all the positions of the photographed sightings, and a CSV appear in the “Image Submission” folder for that year. It will be labeled “NEFSC Sighting Data Table_Twin Otter_[system date].csv”. Rename this whatever you want and save as a workbook if you’d like.
