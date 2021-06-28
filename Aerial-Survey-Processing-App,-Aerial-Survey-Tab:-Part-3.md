@@ -3,10 +3,10 @@
 ### 1. Click Export CSV (this takes about 10 sec)
 * This will write your f_YYMMDD.csv files as mentioned in the previous section. To continue data editing, proceed to Part 5
 * Report tables and a figure will be generated
-  * A map of the survey is generated which excludes all psi sightings and includes DMA and SMA areas
+  * A map of the survey is generated which excludes all psi sightings and includes DMAs and SMAs active on the survey date
   * Summary table of all large whale species including the total number sighted
   * Sightings table of all right whales sighted. These are actual position (ap) sightings
-  * You need to fill out the “Report Notes” with info on conditions and beaufort, and anything else noteworthy
+  * You need to fill out the “Report Notes” with info on conditions and Beaufort, and anything else noteworthy
 ### 2. If the above items look good, click “Generate Report”. 
 
 
