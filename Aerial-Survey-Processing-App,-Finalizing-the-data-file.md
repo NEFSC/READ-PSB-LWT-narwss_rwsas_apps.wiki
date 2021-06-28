@@ -5,4 +5,4 @@
 * Datetime to custom ‘yyyy-mm-dd hh:mm:ss’
 * Format Lat and Long to 5 digit numbers
 * Format Speed and Heading to 2 digit numbers
-### 3. Edit per the manual, but also take into account the Edits in Part 2 that are done by the app. This mostly means, pay attention to the data you entered into the system. The system will do the job correctly if you told it the correct stuff.
+### 3. Edit per the manual, but also take into account the Edits in Part 2 that are done by the app. This mostly means, pay attention to the data you entered into the system. The system should do the job correctly if you told it the correct stuff.
