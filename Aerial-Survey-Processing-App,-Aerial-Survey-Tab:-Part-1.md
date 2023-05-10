@@ -10,7 +10,7 @@ All raw files need to be in the edit_data file for the survey day labeled as fol
 
 ### 1. Choosing the file pathway
    * The “Network” option is the default for use at the office or over VPN.
-   * The “Local” option is for use off network when VPN is not available (when surveys are done out of the country) or in a shiny EMERGENCY. If you are looking locally, the pathway you enter should be the pathway where the edit files are stored. 
+   * The “Local” option is for use off network when VPN is not available (when surveys are done out of the country) or in a shiny EMERGENCY. If you are looking locally, the pathway you enter should be the pathway to the folder where the edit files are stored. 
 
 ### 2. Enter the survey date as YYMMDD. 
 ### 3. Enter the tail number for the plane that was used on this survey (e.g. 57)
