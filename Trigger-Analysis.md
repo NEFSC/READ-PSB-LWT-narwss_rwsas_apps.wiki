@@ -1,7 +1,7 @@
-# Dynamic right whale SLOW zone analysis
+# Dynamic right whale Slow Zone analysis
 > This feature is only available on the network
 
-This App is for use by the hotline holder or an acoustic analyst to evaluate if visual sightings or acoustic detections trigger dynamic management areas.
+This App is for use by the hotline holder or an acoustic analyst to evaluate if visual sightings or acoustic detections trigger dynamic right whale Slow Zones.
 
 ![](https://cdn2.webdamdb.com/md_QLgVja9OdN10.jpg?1594825470)
 
