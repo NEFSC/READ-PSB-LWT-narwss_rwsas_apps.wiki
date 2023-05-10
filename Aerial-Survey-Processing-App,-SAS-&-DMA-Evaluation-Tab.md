@@ -1,5 +1,5 @@
 # Upload to SAS and DMA evaluation and upload
-> These features are only available on the network
+> These features are only available on the network or if using example data via the "./example_data/" local file pathway
 
 ### 1. Right whale sightings for SAS:
 * A table of right whale sightings will be displayed which is compiled from the ap sightings. This table is bound for SAS, so make sure it make sense.
