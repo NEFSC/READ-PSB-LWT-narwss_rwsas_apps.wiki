@@ -46,10 +46,10 @@
 * ACTUAL_HEADING = calculated from heading of plane and the direction observer calls.
 * Last observed value carried through for the following fields: BEAUFORT, VISIBILTY, CLOUD_CODE, GLARE_L, GLARE_R, QUALITY_L, QUALITY_R
 * Gets rid of rows of data before on watch unless they are sightings.
-* FLIGHT_TYPE = Determined by the presence of the following in the EFFORT_COMMENTS field: beg rwmr, beg mrnm, or beg cs. If none of these strings are present, it will default to what the rest of the survey is (for example, for off watch sightings during rwmr, this will = 20. If you never mention rwmr or and of the other FLIGHT_TYPE codes, this will = NA).
+* FLIGHT_TYPE = Determined by the presence of the following in the EFFORT_COMMENTS field: 'beg rwmr', 'beg mrnm', or 'beg cs'. If none of these strings are present, it will default to what the rest of the survey is (for example, for off watch sightings during rwmr, this will = 20. If you never mention 'rwmr' or any of the other FLIGHT_TYPE codes, this will = NA).
 * LEG_TYPE = Determined by the presence of the following in the EFFORT_COMMENTS field: break, str, st, ha, di, br, ra, fi, cr, tr, ds. If none of these strings are present, the default is 1.
-* LEG_STAGE = Determined by the presence of the following in the EFFORT_COMMENTS field: off watch, beg , break, res , end. If none of these strings are present, = 0. Will change if != 0 and SIGHTING_COMMENTS contain ‘alt obs’.
-* PSB_LEGSTAGE = Determined by the presence of the following in the EFFORT_COMMENTS field: off watch, beg , break, res , end. If none of these strings are present, = 0. Will change if SIGHTING_COMMENTS contain any of the following: alt obs, ap, fin est.
+* LEG_STAGE = Determined by the presence of the following in the EFFORT_COMMENTS field: 'off watch', 'beg ', 'break', 'res ', 'end'. If none of these strings are present, = 0. Will change if != 0 and SIGHTING_COMMENTS contain ‘alt obs’.
+* PSB_LEGSTAGE = Determined by the presence of the following in the EFFORT_COMMENTS field: 'off watch', 'beg ', 'break', 'res ', 'end'. If none of these strings are present, = 0. Will change if SIGHTING_COMMENTS contain any of the following: 'alt obs', 'ap', 'fin est'.
 * Last observed value carried through for the following fields: FLIGHT_TYPE, LEG_TYPE, LEG_STAGE, PSB_LEGSTAGE. Any changes to LEGSTAGE or PSB_LEGSTAGE due to SIGHTING_COMMENTS is not carried.
 * Off watch lines without sightings or EFFORT_COMMENTS are deleted.
 * Event numbers generated.
