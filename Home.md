@@ -7,7 +7,7 @@
 ### 1. [Aerial Survey Processing App](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Aerial-Survey-Processing-App)
 ### 2. [Trigger Analysis](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Trigger-Analysis)
 ### 3. [Photo Position Finder](https://github.com/leahcrowe/narwss_rwsas_apps/wiki/Photo-Position-Finder)
-### 4. [SLOW zone viewer](https://github.com/NEFSC/READ-PSB-LWT-narwss_rwsas_apps/wiki/SLOW-zone-viewer)
+### 4. [Slow Zone Viewer](https://github.com/NEFSC/READ-PSB-LWT-narwss_rwsas_apps/wiki/SLOW-zone-viewer)
 
 > For all apps, please only click the buttons once -- double clicking causes problems.
 
